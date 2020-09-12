@@ -1,4 +1,6 @@
-_Last Updated: 11 February 2019_
+_Last Updated: 12 September 2020_
+
+You can find the history of our Privacy Policy [here](Privacy-Policy/_history).
 
 ## We only collect what we need.
 ScrollRole only collects the following data from its users:
