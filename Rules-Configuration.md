@@ -1,9 +1,7 @@
-# Rules Configuration
-
 The configuration is a YAML file. (Check out [YAML Version 1.2](http://www.yaml.org/spec/1.2/spec.html) for details on
 the YAML specifications.)
 
-## TERMINOLOGY
+# TERMINOLOGY
 
 The YAML documentation refers to a list of things as a `collection.` Instead, I will call each of these a `list`.
 
@@ -29,7 +27,7 @@ proficiencies:
 ```
 
 
-## OVERVIEW
+# OVERVIEW
 
 The configuration file includes all backgrounds, classes, and races.
 
@@ -40,7 +38,7 @@ races:
 ```
 
 
-## BACKGROUNDS ##
+# BACKGROUNDS
 
 The `backgrounds` mapping contains a list of background definitions.
 
@@ -73,7 +71,7 @@ backgrounds:
   - `flaws`
 
 
-## CLASSES ##
+# CLASSES
 
 The `classes` mapping contains a list of class definitions.
 
@@ -107,7 +105,7 @@ classes:
 [Unlockable Object](#unlockable-object))
 
 
-## RACES ##
+# RACES
 
 The `races` mapping contains a list of class definitions.
 
@@ -141,15 +139,15 @@ races:
 - `subraces`: List of possible subraces. (See: [Subrace Object](#subrace-object))
 
 
-## GENERAL OBJECTS ##
+# GENERAL OBJECTS
 
-### Overview on Objects
+## Overview on Objects
 Whenever two Lists are applicable, the Lists are combined. For instance, if a sub-race provided your character with a
 list of features, those features are added to your other List of features.
 
 All Lists default to an empty List if they are not required.
 
-### Ability Score Adjustment Object
+## Ability Score Adjustment Object
 Each Ability Score Adjustment Object represents an ability score modifier from the base value.
 
 - `ability`: (REQUIRED) String for the ability (`STR` | `DEX` | `CON` | `WIS` | `INT` | `CHA`)
@@ -162,7 +160,7 @@ abilityScoreAdjustments:
   ...
 ```
 
-### Choice Object
+## Choice Object
 Each Choice Object represent a decision the player needs to make.
 
 - `name`: String
@@ -200,21 +198,21 @@ choices:
     use: abilityScoreImprovement
 ```
 
-### Condition Object
+## Condition Object
 Each Condition Object represents the requirements for an unlockable being unlocked.
 
 - `level`: Number of the level required
 - `feature`: String name of a feature required
 - `proficiency`: Proficiency required (See: [Proficiency Object](#proficiency-object))
 
-### Feature Object
+## Feature Object
 Each Feature Object represents any of the various background, class, or race features.
 
 - `name`: (REQUIRED) String
 - `description`: List of paragraph Strings
 - `shortDescription`: String abbreviation version of `description`
 
-### List Selector Object
+## List Selector Object
 Each List Selector Object represents a List query. It will query the List with the provided `name`. If additional fields
 are provided, the List will be filtered by level or type, accordingly.
 
@@ -222,7 +220,7 @@ are provided, the List will be filtered by level or type, accordingly.
 - `levels`: List of Numbers for the levels of interest
 - `types`: List of Strings for the types of interest
 
-### Proficiency Object
+## Proficiency Object
 Each Proficiency Object represents being proficient in something. It can be a skill, language, tool, armor, weapon, or
 saving throw.
 
@@ -230,7 +228,7 @@ saving throw.
 - `type`: (REQUIRED) String for the proficiency type (`armor` | `language` | `saving throw` | `skill` | `tool` |
 `weapon`)
 
-### Spellcasting Object
+## Spellcasting Object
 The Spellcasting Object defines how spellcasting works.
 
 - `description`: List of paragraph Strings
@@ -242,7 +240,7 @@ The Spellcasting Object defines how spellcasting works.
 - `spellSlots`: Object defining how many slots are available and how they work (See:
 [Spell Slots Object](#spell-slots-object))
 
-#### Spell Slots Object
+### Spell Slots Object
 Each Spell Slots Object defines how many spell slots are available and how they work.
 
 - `description`: (REQUIRED) List of paragraph Strings
@@ -256,13 +254,13 @@ Each Spell Slots Object defines how many spell slots are available and how they 
 - `L8`: Number of level eight spell slots
 - `L9`: Number of level nine spell slots
 
-### Spell Object
+## Spell Object
 Each Spell Object represents a spell that can be cast.
 
 - `name`: (REQUIRED) String
 - `level`: (REQUIRED) Number from 0 to 9. Level 0 is a cantrip.
 
-### Subrace Object
+## Subrace Object
 Each Subrace Object represents a subrace. It is basically a race with less options.
 
 - `name`: (REQUIRED) String for the race name.
@@ -274,7 +272,7 @@ Each Subrace Object represents a subrace. It is basically a race with less optio
 [Proficiency Object](#proficiency-object))
 - `choices`: List of race choices to be made at character creation. (See: [Choice Object](#choice-object))
 
-### Unlockable Object
+## Unlockable Object
 Each Unlockable Object represents something that can be unlocked once a condition is met.
 
 - `condition`: (REQUIRED) Condition Object defining the requirements to unlock this 
