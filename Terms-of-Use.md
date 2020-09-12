@@ -1,10 +1,8 @@
-_Effective Date: 11 February 2019_
+_Effective Date: [12 September 2020](Terms-of-Use/_history)_
 
 By using ScrollRole, you agree to these Terms of Use ("Terms"). If you disagree with any of the Terms, you can’t use ScrollRole.
 
 We can change these Terms at any time without notice. At our discretion, we can determine if the changes are material and if necessary contact all users with accounts.
-
-You can find the history of our Terms [here](Terms-of-Use/_history).
 
 # The Open-Gaming License ([OGL](http://dnd.wizards.com/articles/features/systems-reference-document-srd)) and Your Content
 ScrollRole follows the OGC and only provides rules for Dungeons and Dragons (D&D) content from the Systems Reference Document (SRD).
